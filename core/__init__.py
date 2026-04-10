@@ -1,0 +1,3 @@
+"""
+Initiating core module
+"""
